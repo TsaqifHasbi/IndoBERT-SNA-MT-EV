@@ -1,0 +1,64 @@
+# Python Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment Variables & Local Secrets
+.env
+.env.*
+!.env.example
+*.env.local
+.streamlit/secrets.toml
+accounts.db
+*.db
+*.ipynb
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*.class
+*.pyc
+
+# IDE / Editor / OS Files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary Bundles, Local Thesis Drafts, Binaries & Scratch
+*.exe
+*.tgz
+*.tar.gz
+*.zip
+*.docx
+*.pdf
+*.bib
+*.ris
+~$*
+Proposal Tugas Akhir_Secondary/
+all_dosen_comments.json
+scratch/
+
+# Raw Scraping Outputs & Large Raw CSVs
+ScrapeData/
+ScrapeData_TA_Elektrifikasi/
+*.csv
+
+# Large Model Weights (> 100 MB — Excluded to respect GitHub 100 MB limit)
+*.safetensors
+*.bin
+*.pt
+
+# Keep Runtime Parquet Corpora, SNA Graphs & Model Evaluation Metadata for Streamlit
+!data/master_scraped_corpus.parquet
+!data/enriched_corpus_for_sna.parquet
+!data/gold_standard_sample_1000.csv
+!data/gold_standard_annotated_1000.csv
+!sna/output/*.gexf
+!sna/output/*.json
+!models/**/evaluation_metrics.json
+!models/**/confusion_matrix*.png
+!models/**/config.json
+!models/**/tokenizer*.json
