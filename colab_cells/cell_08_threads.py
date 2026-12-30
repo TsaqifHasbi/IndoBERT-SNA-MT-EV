@@ -709,7 +709,7 @@ def scrape_threads(keyword, max_results=50000):
 # ============================================================
 if __name__ == "__main__":
     print("[TEST] Memulai test scrape Threads (Selenium)...")
-    data = scrape_threads("makan bergizi gratis", max_results=5)
+    data = scrape_threads("mobil listrik", max_results=5)
     print(f"Berhasil ambil {len(data)} data")
     for d in data:
         print(f"  - Likes: {d['likes']}, Comments: {d['comments']}, Handle: {d['handle']}")

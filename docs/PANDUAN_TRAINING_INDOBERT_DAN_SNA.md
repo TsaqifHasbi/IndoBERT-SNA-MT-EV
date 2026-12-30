@@ -1,7 +1,7 @@
 # 📘 PANDUAN LENGKAP TUGAS AKHIR (TA): INDOBERT & SOCIAL NETWORK ANALYSIS (SNA) BY SENTIMENT
 
 > [!IMPORTANT]
-> **Fokus Utama Penelitian**: *Marketing Tools & Social Network Analysis (SNA) by Sentiment Menggunakan Deep Learning IndoBERT untuk Analisis Persepsi Kebijakan Publik (Studi Kasus: MBG, KDMP, dan Sekolah Rakyat Menuju Pemilu 2029).*  
+> **Fokus Utama Penelitian**: *Integrasi IndoBERT dan Multiplatform Social Network Analysis (SNA) sebagai Sistem Marketing Intelligence pada Riset Opini Publik Elektrifikasi Kendaraan (EV) di Indonesia (Studi Kasus: Elektrifikasi Kendaraan, Mobil Listrik, dan Motor Listrik).*  
 > **Benchmark Arsitektur**: Integrasi Metrik Intelijen Media & Standar Pemantauan Eksekutif **Kementerian Pekerjaan Umum Republik Indonesia**.
 
 ---
@@ -88,7 +88,7 @@ Untuk kelas $i$:
 $$\text{Recall}_i = \frac{C_{ii}}{\sum_{j=0}^{2} C_{ij}} = \frac{\text{True Positive}_i}{\text{True Positive}_i + \text{False Negative}_i}$$
 
 * **Signifikansi untuk Kebijakan Publik (Sangat Krusial!)**:
-  Dalam pemantauan isu pemerintah (seperti keracunan makanan MBG atau mutu gedung Sekolah Rakyat ambrol), **Recall Negatif adalah metrik yang paling vital**. Jika Recall Negatif rendah, krisis sosial di masyarakat tidak terdeteksi oleh sistem (*missed crisis*), sehingga pimpinan terlambat merespons.
+  Dalam pemantauan opini publik elektrifikasi kendaraan (seperti keluhan baterai/SPKLU, harga jual kembali, atau insiden keamanan EV), **Recall Negatif adalah metrik yang paling vital**. Jika Recall Negatif rendah, keluhan krusial konsumen tidak terdeteksi oleh sistem (*missed pain points*), sehingga pemangku kepentingan terlambat merespons.
 
 ---
 

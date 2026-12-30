@@ -1193,7 +1193,7 @@ def scrape_tiktok(keyword, max_results=50000):
 # ============================================================
 if __name__ == "__main__":
     print("[TEST] Memulai test scrape TikTok (Selenium)...")
-    data = scrape_tiktok("makan bergizi gratis", max_results=10)
+    data = scrape_tiktok("mobil listrik", max_results=10)
     print(f"Berhasil ambil {len(data)} data")
     for d in data:
         print(f"  - Views: {d['views']}, Likes: {d['likes']}, Saves: {d['saves']}, Comments: {d['comments']}")

@@ -814,7 +814,7 @@ def scrape_twitter(keyword, max_results=50000, since=None, until=None):
 if __name__ == "__main__":
     print("[TEST] Memulai test scrape Twitter (Selenium - 2 Fase)...")
     reset_tracking()
-    data = scrape_twitter("makan bergizi gratis", max_results=10)
+    data = scrape_twitter("mobil listrik", max_results=10)
     print(f"Berhasil ambil {len(data)} data")
     for d in data:
         print(f" -> {d['handle']} | Likes: {d['likes']} | {d['created_at']} | Content: {str(d['content'])[:50]}...")

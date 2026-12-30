@@ -319,7 +319,7 @@ if __name__ == "__main__":
     else:
         print("[INFO] Menggunakan jalur Fallback (API Key tidak ditemukan)")
 
-    test = scrape_youtube("Makan Bergizi Gratis", max_results=5)
+    test = scrape_youtube("mobil listrik", max_results=5)
     print(f"[OK] YouTube: {len(test)} video ditemukan")
 
     for t in test[:3]:

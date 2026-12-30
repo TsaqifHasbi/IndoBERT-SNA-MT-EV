@@ -1,9 +1,9 @@
-# 🕸️ Modul Scraping & Crawling Multi-Platform
+# 🕸️ Modul Scraping & Crawling Multi-Platform (EV)
 
-Folder ini memuat seluruh mesin scraping dan crawler data publik untuk 3 topik fokus kebijakan:
-1. **MBG (Makan Bergizi Gratis)**
-2. **KDMP (Koperasi Desa Merah Putih)**
-3. **Sekolah Rakyat**
+Folder ini memuat seluruh mesin scraping dan crawler data publik untuk 3 pilar topik riset **Elektrifikasi Kendaraan (EV)** di Indonesia (rentang target: **1 Januari 2024 – 30 September 2026**):
+1. **Elektrifikasi Kendaraan** (kebijakan, subsidi, SPKLU, ekosistem EV)
+2. **Mobil Listrik** (adopsi, komparasi, harga, baterai, keluhan)
+3. **Motor Listrik** (konversi, subsidi motor listrik, jarak tempuh, pengisian daya)
 
 Semua hasil scraping otomatis disimpan ke: `../ScrapeData/`
 
@@ -12,16 +12,17 @@ Semua hasil scraping otomatis disimpan ke: `../ScrapeData/`
 ## 🚀 Cara Menjalankan Scraper
 
 ### Cara 1: Menggunakan Master Controller dari Root (Paling Mudah)
-Buka terminal di root project (`d:\Project_Streamlit\IndoBERT_SNA_MT_PP`):
+Buka terminal di root project (`d:\Project_Streamlit\IndoBERT_SNA_MT_EV`):
 ```bash
-python run_scraper.py youtube     # Scraping YouTube
-python run_scraper.py news        # Scraping Berita Online (Bing/Google/DDG)
-python run_scraper.py tiktok      # Scraping TikTok
-python run_scraper.py instagram   # Scraping Instagram
-python run_scraper.py twitter     # Scraping Twitter/X
-python run_scraper.py threads     # Scraping Threads
-python run_scraper.py facebook    # Scraping Facebook
-python run_scraper.py all         # Menjalankan seluruh platform secara berurutan
+python run_pipeline.py status      # Cek status jumlah data & pipeline
+python run_pipeline.py yt          # Scraping YouTube (API Rotation)
+python run_pipeline.py news        # Scraping Berita Online (Google/Bing News)
+python run_pipeline.py tt          # Scraping TikTok (Top + Video + Photo)
+python run_pipeline.py ig-collect  # Scraping Instagram Tahap 1 (Kumpulkan URL)
+python run_pipeline.py ig-scrape   # Scraping Instagram Tahap 2 (Ekstrak Detail)
+python run_pipeline.py tw          # Scraping Twitter/X (Top + Latest)
+python run_pipeline.py th          # Scraping Threads (Top + Recent)
+python run_pipeline.py fb          # Scraping Facebook (Filter Tahun + Top/Recent)
 ```
 
 ### Cara 2: Menjalankan Script Platform Langsung
@@ -38,6 +39,6 @@ python colab_cells/run_facebook_only.py
 ---
 
 ## ⚙️ Konfigurasi Kredensial & Keyword
-* **[`cell_02_config.py`](file:///d:/Project_Streamlit/IndoBERT_SNA_MT_PP/colab_cells/cell_02_config.py)**:
-  * File sentral yang memuat API Keys, cookies peramban (Twitter, TikTok, Instagram, Facebook), serta **139 variasi kata kunci pencarian**.
-  * Jika cookie kadaluarsa, cukup perbarui nilainya di file ini atau di `.env`.
+* **[`cell_02_config.py`](cell_02_config.py)**:
+  * File sentral yang memuat **45 kata kunci pencarian EV** (15 per topik), rentang tanggal TA, serta loader kredensial dari `.env` (YouTube API Keys, cookie X/Threads/TikTok/Facebook, dan 12-account rotation Instagram).
+  * Jika cookie kadaluarsa, cukup perbarui nilainya di file `.env` (lihat `.env.example` sebagai template).

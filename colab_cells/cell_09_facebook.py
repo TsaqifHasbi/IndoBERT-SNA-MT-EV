@@ -1492,7 +1492,7 @@ def enrich_single_facebook_post(url_post):
 # ============================================================
 if __name__ == "__main__":
     print("[TEST] Memulai test scrape Facebook (Selenium)...")
-    data = scrape_facebook("makan bergizi gratis", max_results=10)
+    data = scrape_facebook("mobil listrik", max_results=10)
     print(f"Berhasil ambil {len(data)} data")
     if FB_DRIVER:
         FB_DRIVER.quit()
